@@ -1,0 +1,39 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: transparent;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  background: transparent;
+}
+
+.electron-overlay {
+  pointer-events: none;
+}
+
+.electron-overlay.drawing-active {
+  pointer-events: auto;
+}
+
+/* Ensure toolbar is always clickable */
+.toolbar {
+  pointer-events: auto !important;
+  position: fixed;
+  z-index: 9999;
+}
+
+/* Make canvas click-through when not drawing */
+.canvas-container {
+  pointer-events: none;
+}
+
+.canvas-container.drawing {
+  pointer-events: auto;
+}

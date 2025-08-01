@@ -1,0 +1,6 @@
+
+{
+  "name": "Screen Doodle",
+  "description": "An application that allows you to activate a transparent overlay and doodle anywhere on your screen, over any open content.",
+  "requestFramePermissions": ["transparency"]
+}
